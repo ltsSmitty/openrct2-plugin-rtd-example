@@ -16,5 +16,8 @@
 		"nodemon": "^3.1.14",
 		"rollup": "^4.60.2",
 		"tslib": "^2.5.0"
+	},
+	"dependencies": {
+		"openrct2-flexui": "0.1.0-prerelease.15"
 	}
 }

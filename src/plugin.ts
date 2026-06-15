@@ -1,9 +1,9 @@
 import { startup } from "./startup";
 
 registerPlugin({
-	name: "Name of your plugin",
+	name: "Ride Type Descriptor Inspector",
 	version: "1.0",
-	authors: [ "Your name" ],
+	authors: ["ltsSmitty"],
 	type: "remote",
 	licence: "MIT",
 	/**
@@ -12,6 +12,6 @@ registerPlugin({
 	 * version. Version 111 equals the v0.5.0 release.
 	 * @see https://github.com/OpenRCT2/OpenRCT2/blob/v0.5.0/src/openrct2/scripting/ScriptEngine.h#L45
 	 */
-	targetApiVersion: 111,
+	targetApiVersion: 115,
 	main: startup,
 });

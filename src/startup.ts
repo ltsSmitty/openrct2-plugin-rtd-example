@@ -1,20 +1,13 @@
-function onClickMenuItem()
-{
-	// Write code here that should happen when the player clicks the menu item under the map icon.
+import { mainWindow } from "./ui/window";
+import { Model } from "./viewModels/model";
 
-	console.log("Hello world!");
+function openWindow(model: Model): void {
+	mainWindow(model).open();
 }
 
-
-export function startup()
-{
-	// Write code here that should happen on startup of the plugin.
-
-
-
-	// Register a menu item under the map icon:
-	if (typeof ui !== "undefined")
-	{
-		ui.registerMenuItem("My plugin", () => onClickMenuItem());
+export function startup(): void {
+	if (typeof ui !== "undefined") {
+		const model = new Model();
+		ui.registerMenuItem("Ride Type Descriptor Inspector", () => openWindow(model));
 	}
 }
